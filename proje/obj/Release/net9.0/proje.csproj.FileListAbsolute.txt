@@ -1,0 +1,14 @@
+C:\Users\Meyra\Desktop\proje\bin\Release\net9.0\proje.exe
+C:\Users\Meyra\Desktop\proje\bin\Release\net9.0\proje.deps.json
+C:\Users\Meyra\Desktop\proje\bin\Release\net9.0\proje.runtimeconfig.json
+C:\Users\Meyra\Desktop\proje\bin\Release\net9.0\proje.dll
+C:\Users\Meyra\Desktop\proje\bin\Release\net9.0\proje.pdb
+C:\Users\Meyra\Desktop\proje\obj\Release\net9.0\proje.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Meyra\Desktop\proje\obj\Release\net9.0\proje.AssemblyInfoInputs.cache
+C:\Users\Meyra\Desktop\proje\obj\Release\net9.0\proje.AssemblyInfo.cs
+C:\Users\Meyra\Desktop\proje\obj\Release\net9.0\proje.csproj.CoreCompileInputs.cache
+C:\Users\Meyra\Desktop\proje\obj\Release\net9.0\proje.dll
+C:\Users\Meyra\Desktop\proje\obj\Release\net9.0\refint\proje.dll
+C:\Users\Meyra\Desktop\proje\obj\Release\net9.0\proje.pdb
+C:\Users\Meyra\Desktop\proje\obj\Release\net9.0\proje.genruntimeconfig.cache
+C:\Users\Meyra\Desktop\proje\obj\Release\net9.0\ref\proje.dll
